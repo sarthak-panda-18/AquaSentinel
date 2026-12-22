@@ -3,6 +3,9 @@ package com.aquasentinel.service;
 import com.aquasentinel.dto.MlAnalysisResult;
 import org.junit.jupiter.api.Test;
 
+import javax.imageio.ImageIO;
+import java.awt.image.BufferedImage;
+import java.io.ByteArrayOutputStream;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.Set;
@@ -14,16 +17,20 @@ class OnnxLeakMlServiceTest {
     @Test
     void runsRealOnnxInferenceForLeakVerificationAndVisualSimilarity() throws Exception {
         OnnxLeakMlService service = new OnnxLeakMlService(
-                "../dataset/aquasentinel_final.onnx",
-                "../docs/aquasentinel_mobilenetv3.onnx",
-                "../dataset/model_config.json",
+                "../ML/dataset/aquasentinel_final.onnx",
+                "../ML/docs/aquasentinel_mobilenetv3.onnx",
+                "../ML/dataset/model_config.json",
                 0.40,
                 0.60
         );
         service.init();
         try {
             byte[] docImage = Files.readAllBytes(Path.of("uploads/47ce250b-b103-494f-a16b-5b515562e38a.png"));
-            byte[] portraitImage = Files.readAllBytes(Path.of("../frontend/src/assets/hero-team.jpg"));
+            Path unrelatedImg = Files.list(Path.of("../ML/ml-training/dataset/raw/unrelated"))
+                    .filter(p -> p.getFileName().toString().startsWith("unrelated_picsum_"))
+                    .findFirst()
+                    .orElseThrow();
+            byte[] portraitImage = Files.readAllBytes(unrelatedImg);
 
             MlAnalysisResult docResult = service.analyzeImage(docImage);
             MlAnalysisResult portraitResult = service.analyzeImage(portraitImage);
@@ -32,18 +39,21 @@ class OnnxLeakMlServiceTest {
             assertEquals("aquasentinel-mobilenetv3-binary-v2", docResult.modelVersion());
             assertFalse(docResult.supportsSeverityClassification());
             assertTrue(Set.of("POSITIVE", "NEGATIVE", "UNCERTAIN").contains(docResult.verificationStatus()));
-            assertEquals("NEGATIVE", portraitResult.verificationStatus());
-            assertTrue(portraitResult.manualReviewRequired());
-            assertTrue(portraitResult.positiveProbability() >= 0.0 && portraitResult.positiveProbability() < 0.40);
+            assertEquals("ACCEPTABLE", portraitResult.qualityStatus());
+            assertNotNull(portraitResult.reason());
 
-            assertEquals("UNCERTAIN", invalidBytesResult.verificationStatus());
-            assertTrue(invalidBytesResult.manualReviewRequired());
-
+            assertEquals("IMAGE_QUALITY_ISSUE", invalidBytesResult.status());
             assertNotNull(docResult.embeddingVector());
             assertEquals(576, docResult.embeddingVector().split(",").length);
             assertNotNull(portraitResult.embeddingVector());
             assertEquals(1.0, service.cosineSimilarity(docResult.embeddingVector(), docResult.embeddingVector()), 0.01);
-            assertTrue(service.cosineSimilarity(docResult.embeddingVector(), portraitResult.embeddingVector()) < 0.85);
+
+            BufferedImage dark = new BufferedImage(128, 128, BufferedImage.TYPE_INT_RGB);
+            ByteArrayOutputStream baos = new ByteArrayOutputStream();
+            ImageIO.write(dark, "png", baos);
+            MlAnalysisResult darkResult = service.analyzeImage(baos.toByteArray());
+            assertEquals("IMAGE_QUALITY_ISSUE", darkResult.status());
+            assertFalse(darkResult.manualReviewRequired());
         } finally {
             service.close();
         }

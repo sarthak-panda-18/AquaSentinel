@@ -1,0 +1,43 @@
+{
+  "annotations_file": "ml-training\\data\\processed\\split_annotations.csv",
+  "total_rows": 390,
+  "valid_rows": 390,
+  "error_count": 0,
+  "row_errors": [],
+  "relevance_distribution": {
+    "UNRELATED": 135,
+    "NO_WATER_PROBLEM": 70,
+    "WATER_PROBLEM": 185
+  },
+  "problem_distribution": {
+    "UNRELATED": 135,
+    "NO_WATER_PROBLEM": 70,
+    "TANK_LEAKAGE_OVERFLOW": 25,
+    "WATERLOGGING_FLOODING": 30,
+    "WATER_WASTAGE": 25,
+    "TAP_FAUCET_LEAKAGE": 25,
+    "DRAINAGE_SEWAGE_OVERFLOW": 25,
+    "PIPELINE_LEAKAGE": 30,
+    "INFRASTRUCTURE_DAMAGE": 25
+  },
+  "split_distribution": {
+    "train": 273,
+    "val": 58,
+    "test": 59
+  },
+  "group_leakage_incidents": [],
+  "min_samples_per_class_for_production": 100,
+  "underrepresented_relevance_classes": {
+    "NO_WATER_PROBLEM": 70
+  },
+  "underrepresented_problem_classes": {
+    "PIPELINE_LEAKAGE": 30,
+    "TAP_FAUCET_LEAKAGE": 25,
+    "TANK_LEAKAGE_OVERFLOW": 25,
+    "WATERLOGGING_FLOODING": 30,
+    "DRAINAGE_SEWAGE_OVERFLOW": 25,
+    "WATER_WASTAGE": 25,
+    "INFRASTRUCTURE_DAMAGE": 25
+  },
+  "production_ready": false
+}

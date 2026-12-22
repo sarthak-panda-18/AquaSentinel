@@ -1,0 +1,7 @@
+{
+  "status": "CALIBRATED",
+  "val_samples": 992,
+  "temperature": 0.75,
+  "ece_before": 0.0573,
+  "ece_after": 0.0136
+}

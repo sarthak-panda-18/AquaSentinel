@@ -167,6 +167,11 @@ public class IssueService {
                 issue.setMlManualReviewRequired(ml.manualReviewRequired());
                 issue.setMlModerationStatus(ml.manualReviewRequired() ? "PENDING_VERIFICATION" : "NONE");
                 issue.setMlModelVersion(ml.modelVersion());
+                issue.setMlProblemType(ml.problemType());
+                issue.setMlConfidence(ml.confidence());
+                issue.setMlQualityStatus(ml.qualityStatus());
+                issue.setMlReason(ml.reason());
+                issue.setMlPredictedAt(Instant.now());
                 issue.setMlEmbedding(ml.embeddingVector());
                 issueRepository.save(issue);
 

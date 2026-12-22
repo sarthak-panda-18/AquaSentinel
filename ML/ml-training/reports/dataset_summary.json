@@ -1,0 +1,45 @@
+{
+  "total_raw_images": 6621,
+  "total_annotated_rows": 6621,
+  "rejected_images_count": 0,
+  "verified_images_count": 0,
+  "unverified_images_count": 6621,
+  "uncertain_review_count": 0,
+  "missing_annotations_count": 0,
+  "missing_annotations_sample": [],
+  "exact_duplicates_count": 0,
+  "near_duplicates_count": 457,
+  "category_distribution": {
+    "PIPELINE_LEAKAGE": 1956,
+    "TAP_FAUCET_LEAKAGE": 334,
+    "TANK_LEAKAGE_OVERFLOW": 216,
+    "WATERLOGGING_FLOODING": 649,
+    "DRAINAGE_SEWAGE_OVERFLOW": 341,
+    "WATER_WASTAGE": 365,
+    "INFRASTRUCTURE_DAMAGE": 378,
+    "NORMAL_WATER_SCENE": 741,
+    "UNRELATED": 1641
+  },
+  "quality_distribution": {
+    "GOOD": 6580,
+    "DARK": 33,
+    "BLURRY": 3,
+    "LOW_RESOLUTION": 5
+  },
+  "severity_distribution": {
+    "UNKNOWN": 4239,
+    "NONE": 2382
+  },
+  "resolution_distribution": {
+    "512-1023px": 4969,
+    "224-511px": 1624,
+    "<224px": 28
+  },
+  "split_distribution": {
+    "train": 4635,
+    "validation": 992,
+    "test": 994
+  },
+  "class_imbalance_warnings": [],
+  "data_leakage_warnings": []
+}

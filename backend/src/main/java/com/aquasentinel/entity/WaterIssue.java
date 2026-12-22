@@ -94,6 +94,21 @@ public class WaterIssue {
     @Column(name = "ml_moderation_note", length = 500)
     private String mlModerationNote;
 
+    @Column(name = "ml_problem_type", length = 50)
+    private String mlProblemType;
+
+    @Column(name = "ml_confidence")
+    private Double mlConfidence;
+
+    @Column(name = "ml_quality_status", length = 40)
+    private String mlQualityStatus;
+
+    @Column(name = "ml_reason", length = 500)
+    private String mlReason;
+
+    @Column(name = "ml_predicted_at")
+    private Instant mlPredictedAt;
+
     @Column(name = "ai_auto_assigned")
     private Boolean aiAutoAssigned = false;
 
@@ -172,6 +187,16 @@ public class WaterIssue {
     public void setMlModeratedAt(Instant mlModeratedAt) { this.mlModeratedAt = mlModeratedAt; }
     public String getMlModerationNote() { return mlModerationNote; }
     public void setMlModerationNote(String mlModerationNote) { this.mlModerationNote = mlModerationNote; }
+    public String getMlProblemType() { return mlProblemType; }
+    public void setMlProblemType(String mlProblemType) { this.mlProblemType = mlProblemType; }
+    public Double getMlConfidence() { return mlConfidence; }
+    public void setMlConfidence(Double mlConfidence) { this.mlConfidence = mlConfidence; }
+    public String getMlQualityStatus() { return mlQualityStatus; }
+    public void setMlQualityStatus(String mlQualityStatus) { this.mlQualityStatus = mlQualityStatus; }
+    public String getMlReason() { return mlReason; }
+    public void setMlReason(String mlReason) { this.mlReason = mlReason; }
+    public Instant getMlPredictedAt() { return mlPredictedAt; }
+    public void setMlPredictedAt(Instant mlPredictedAt) { this.mlPredictedAt = mlPredictedAt; }
     public boolean isAiAutoAssigned() { return Boolean.TRUE.equals(aiAutoAssigned); }
     public void setAiAutoAssigned(Boolean aiAutoAssigned) { this.aiAutoAssigned = Boolean.TRUE.equals(aiAutoAssigned); }
     public boolean isAiEscalated() { return Boolean.TRUE.equals(aiEscalated); }

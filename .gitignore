@@ -26,3 +26,12 @@ frontend/.vite/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# ML large raw/processed/split image binaries (keep scripts, configs, annotations, reports, and ONNX models)
+ML/ml-training/dataset/raw/
+ML/ml-training/dataset/processed/
+ML/ml-training/dataset/splits/
+ML/ml-training/dataset/rejected/
+ML/dataset/updatedDataset/
+__pycache__/
+*.pyc

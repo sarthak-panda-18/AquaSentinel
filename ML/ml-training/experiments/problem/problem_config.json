@@ -1,0 +1,36 @@
+{
+  "model_version": "aquasentinel-problem-mobilenet_v3_large-v1",
+  "architecture": "mobilenet_v3_large",
+  "task": "problem",
+  "input_dimensions": [
+    1,
+    3,
+    224,
+    224
+  ],
+  "input_tensor_name": "input",
+  "output_tensor_name": "logits",
+  "color_channel_order": "RGB",
+  "resize_method": "letterbox_pad",
+  "normalization_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "normalization_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "class_mapping": {
+    "0": "PIPELINE_LEAKAGE",
+    "1": "TAP_FAUCET_LEAKAGE",
+    "2": "TANK_LEAKAGE_OVERFLOW",
+    "3": "WATERLOGGING_FLOODING",
+    "4": "DRAINAGE_SEWAGE_OVERFLOW",
+    "5": "WATER_WASTAGE",
+    "6": "INFRASTRUCTURE_DAMAGE"
+  },
+  "temperature": 0.95,
+  "onnx_max_diff": 5.066394805908203e-06
+}

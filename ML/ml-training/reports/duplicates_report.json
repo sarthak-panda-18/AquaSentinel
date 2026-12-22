@@ -1,0 +1,2751 @@
+{
+  "total_images_checked": 6621,
+  "exact_duplicate_count": 0,
+  "near_duplicate_count": 457,
+  "similarity_threshold": 0.92,
+  "exact_duplicates": [],
+  "near_duplicates": [
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0106_bcc6f880.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0208_baf7bf4d.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0116_23af712d.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0209_30f24398.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0117_7cadc7eb.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0210_6c8c75a7.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0119_35681403.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0211_e921fe9e.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0113_6cde5a12.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0212_fc4a4c79.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0124_ed00707e.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0214_bc9d8ed8.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0125_dd7d6833.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0215_eee4d203.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0115_57aca0c8.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0216_d4b5061e.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0130_923b0daa.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0217_8b40f03d.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0132_7ef805ce.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0218_453084f3.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0131_87661b2d.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0219_a1ab1db8.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0140_4885fd47.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0220_6801b35c.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0146_59ec02a8.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0221_9b4b966f.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0135_66386650.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0222_e8ee04d7.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0143_eb050051.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0223_3730bf50.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0114_d14f1fea.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0224_d7b778e9.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0137_9fa8ae6c.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0225_f149593b.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0145_86a8fb86.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0226_03fb1a7f.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0134_0b954a91.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0227_739de122.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0152_cdabf9c3.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0228_06448739.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0108_66535085.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0232_7d239e1f.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_00296_450b1db7.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0244_e985599b.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_00295_6d989f54.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0247_de3935cd.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_00297_f2ea65ba.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0248_101f7b44.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_00322_d5ec82ec.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0260_87005206.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_00299_4bc687a3.jpg",
+      "candidate": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0277_f2a75e58.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikicat_0246_661b393d.jpg",
+      "candidate": "dataset/raw/infrastructure_damage/infrastructure_damage_wikicat_0247_cee06eed.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikicat_0273_5ecf289c.jpg",
+      "candidate": "dataset/raw/infrastructure_damage/infrastructure_damage_wikicat_0277_b92c5a84.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikimedia_00362_4d0358c1.jpg",
+      "candidate": "dataset/raw/infrastructure_damage/infrastructure_damage_wikimedia_00369_8efb5349.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikimedia_0061_dada8c51.jpg",
+      "candidate": "dataset/raw/infrastructure_damage/infrastructure_damage_wikimedia_0100_73279031.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikimedia_0085_85b0d459.jpg",
+      "candidate": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00590_23ad6b3d.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00596_f36ff1d4.jpg",
+      "candidate": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00645_1728b50f.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00579_3281b56c.jpg",
+      "candidate": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00684_944895d5.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00645_1728b50f.jpg",
+      "candidate": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00686_e83ee0ac.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0067_95850895.jpg",
+      "candidate": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00723_c2c75564.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00579_3281b56c.jpg",
+      "candidate": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0182_ad98d84b.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0182_ad98d84b.jpg",
+      "candidate": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0230_ba033daa.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikicat_0205_44372503.png",
+      "candidate": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0292_5dd00fd4.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00684_944895d5.jpg",
+      "candidate": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0342_057176dc.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00645_1728b50f.jpg",
+      "candidate": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0367_15d1aec3.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0233_25cde8bd.jpg",
+      "candidate": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0395_94e5dff6.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0386_db67faa1.jpg",
+      "candidate": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0398_b637a396.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0487_0800a86d.jpg",
+      "candidate": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0488_08fe6d07.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0482_c9dc443b.jpg",
+      "candidate": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0490_0cd36257.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0034_66416cb5.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0043_bc36d5f2.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikimedia_00348_4b8aed69.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0060_32f63aaf.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0140_c03efe67.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0144_c5050d97.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0292_5dd00fd4.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0158_b0a6734a.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0461_a7cf867d.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0168_568a3822.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0473_3c239129.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0622_d823084d.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_01942_72686f83.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0406_0af9f22e.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_01943_b5136fd4.png",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0409_f9115507.png",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_01941_2bfe5c60.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0422_d862c1c5.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_01945_ff7e7715.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0423_1ec11628.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_01944_241a2f80.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0426_6c584e84.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_01946_4b7c1142.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0429_1faf2ade.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_01948_99ad51f9.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0432_955f52a2.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikimedia_0116_3ce592a5.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0437_0faf907a.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_01949_7ff3063f.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0444_fb08ad4a.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_01947_e5d5ec05.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0449_e75a808f.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_01951_8359d930.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0473_1d85e865.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_01952_ecda1452.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0476_5f125346.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_01955_a6ace23d.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0487_6bb83b48.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_01953_dc6fbef1.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0491_6ac79701.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_01956_08577e0c.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0499_7c4ad339.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_01954_3c95e238.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0510_a30e5a2b.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0636_4e44b5b9.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0237_77185abb.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0623_bc0b9e6a.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0238_b3b3a452.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0645_fa2f1ad3.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0242_8a450578.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0610_6168bc6b.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0243_df495774.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0629_5aaaabbe.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0245_0b5d4ec4.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0627_bf370edc.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0246_31a43b19.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0630_48a6dc5f.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0248_bd4e32b2.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0626_34a8dacf.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0250_64598766.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0628_0df4f79d.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0251_9eb27093.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0612_c0c3093e.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0252_5bb99667.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0599_fd318c85.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0253_140250c3.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0600_54b08455.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0254_1255e543.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0621_a411f903.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0255_90cc7906.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0613_b617f887.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0256_e4a767ed.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0608_20610b59.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0257_91d4cbba.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0617_5c2d5a1a.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0258_f0828bb7.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0618_1e449808.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0259_cc4190d1.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0609_dbb45c90.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0261_ad6af65a.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0615_18a912b9.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0263_931151de.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0611_dc27bb53.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0270_76fb1321.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0601_b85f2df5.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0282_1783463d.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0602_42f437ff.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0288_7ce3117c.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0624_8fac74d7.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0289_204cc03e.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0604_e5cf524e.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0300_0b1136e6.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0616_2a785bbd.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0303_18535eb5.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0603_29960a22.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0308_0bd69730.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikicat_0190_8cd006fb.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0346_f52b939f.png",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0067_95850895.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0349_a7c088a6.png",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0365_83066ddf.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0366_c183915c.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0067_95850895.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0367_46d09eb8.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_003_9b0c9f74.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0553_fb3761b4.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_002_c38460a7.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0554_707eaa94.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0040_817fc5a7.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0564_e103811a.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_030_416b160a.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0675_87e470c5.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_012_7d8e2085.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0684_3e15a7ac.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0182_590746da.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0687_3253af85.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_016_a2e16468.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0692_ba34bbdf.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0696_431ea6e0.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0698_212d7913.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_0_mp4-2_jpg.rf.3ee3092c9a66a852770d38acd02fd177.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_0_mp4-2_jpg.rf.bcfdf8b9e653bd25bbffd0d5ccf7c61d.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00684_944895d5.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_11_mp4-1_jpg.rf.9a132f8c0f12bcb2f90f3041692230da.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/no_water_problem_005_bb5d9b28.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_11_mp4-2_jpg.rf.490209b5b71dcd516e5941dafb2a6f3f.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_11_mp4-2_jpg.rf.6c88b9dc8107b6e99737331324bf0cc9.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_11_mp4-2_jpg.rf.ac19dd7796afcad323facdff89a92488.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_11_mp4-5_jpg.rf.9a69642ba2ed42df087ada49a61203c5.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_11_mp4-5_jpg.rf.fa94a14e6281950b645ac35f9116fb89.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0284_0a22d212.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_222_mp4-1_jpg.rf.1832aa3b4cd335fe0a3cf2d5882a4f80.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00579_3281b56c.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_222_mp4-2_jpg.rf.6d887e3ea16addf2b31699103c42122e.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0284_0a22d212.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_222_mp4-7_jpg.rf.860968f0c29999aaa59624d815d0b5a0.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_222_mp4-1_jpg.rf.1832aa3b4cd335fe0a3cf2d5882a4f80.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_222_mp4-8_jpg.rf.2b6d1401cc0a37b106752444609278d0.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_333_mp4-14_jpg.rf.abd33cc6837a28735b10bb73978dd76f.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_333_mp4-14_jpg.rf.ca273f571dea0793f703f5899a1a238a.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_11_mp4-1_jpg.rf.9a132f8c0f12bcb2f90f3041692230da.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_333_mp4-21_jpg.rf.4229a99eccc624e984b9e24cea8972ae.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_333_mp4-25_jpg.rf.5faaca01a02b62ec091d0f684587dee9.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_333_mp4-25_jpg.rf.b19e25a7e69dba88fe4c5f819d74cd64.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/no_water_problem_005_bb5d9b28.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_333_mp4-2_jpg.rf.2d909e70af0baf9d4e52914ae8826d3f.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00736_950dbccb.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_333_mp4-8_jpg.rf.0575694cf73cebeb7bfce6d3314e1e64.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_333_mp4-8_jpg.rf.4906743a94401ae964991d36c7a73f89.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_333_mp4-8_jpg.rf.544fdede978778e1977366b24efccf31.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_333_mp4-9_jpg.rf.203f947fa6c951482aaba1100594b3b4.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_333_mp4-9_jpg.rf.6e67dd316e67950d1c0aace5cad8b30c.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0437_0faf907a.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_333_mp4-9_jpg.rf.94a4b3c94336dda7d8eb3093506ad0a8.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_222_mp4-7_jpg.rf.860968f0c29999aaa59624d815d0b5a0.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_74_mp4-20_jpg.rf.be50e8eebba914af8a8a6494577e359e.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_333_mp4-20_jpg.rf.1b2767fdf3157cb820370e6f923ca2a3.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_74_mp4-30_jpg.rf.53cbe8a6c47c7b0848369742422d8972.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/no_water_problem_005_bb5d9b28.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_74_mp4-35_jpg.rf.ad62311f37c249f1bf4b0217c696bd5d.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_74_mp4-35_jpg.rf.36f01cdc6144e4466215b218ef7a769e.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_74_mp4-35_jpg.rf.ba790dd2afe9d390bb55d832997be216.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_333_mp4-2_jpg.rf.2d909e70af0baf9d4e52914ae8826d3f.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_74_mp4-35_jpg.rf.d6bace34edce0563d37639087104bf13.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_11_mp4-4_jpg.rf.c23f907875a7456d9e0bae36a2e4ecca.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_74_mp4-37_jpg.rf.2077fc0b4d5232fde8bcfb75bb0ae59d.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0187_87f76174.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_74_mp4-44_jpg.rf.570c436969c3aca123bcb65c2ae4e42f.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_74_mp4-44_jpg.rf.570c436969c3aca123bcb65c2ae4e42f.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_74_mp4-44_jpg.rf.ea763ea54f44f9b2a1545603d437e3b2.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_11_mp4-2_jpg.rf.490209b5b71dcd516e5941dafb2a6f3f.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_74_mp4-6_jpg.rf.6784f2a35bafdf3e0a39f89dd9d7f2f7.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_90_mp4-10_jpg.rf.dd9f9b5d649d1b710942ea7ea49a94fe.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_90_mp4-10_jpg.rf.e9f3040c52311fbdef6ec4b8a5b6b061.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_90_mp4-2_jpg.rf.1320fca38aed4947c20cad3e1bed4082.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_90_mp4-2_jpg.rf.3513adb9e19723a46d3c2ccdf6c84628.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0342_057176dc.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_90_mp4-3_jpg.rf.db7abed7876d46576509605aa9515385.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00705_21fee289.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_90_mp4-9_jpg.rf.f79419340c5fc68abf5fb3adc7d8fe56.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_91_mp4-0_jpg.rf.7be2a18d452100b354aab68047b12aad.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_91_mp4-0_jpg.rf.f132cfc87dcc8f3b0edb2b2532e720d3.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_74_mp4-26_jpg.rf.053ceaa314a15787b77dafc9510be80e.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_91_mp4-12_jpg.rf.5bed099814a4d28559742341055b9352.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_91_mp4-13_jpg.rf.61d9cabf888402fa2232f986f60c50b6.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_91_mp4-13_jpg.rf.6b1adef8cf2041ff5fd1683b514a63e4.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_91_mp4-15_jpg.rf.8b50f949a03e1aa284407278f0328969.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_91_mp4-15_jpg.rf.a5213e3a99cb3fa4c725dc5fd174dd70.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_74_mp4-35_jpg.rf.d6bace34edce0563d37639087104bf13.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_91_mp4-16_jpg.rf.bbdd37eaddf14d042e3f204c451dd7d8.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_91_mp4-0_jpg.rf.7be2a18d452100b354aab68047b12aad.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_91_mp4-1_jpg.rf.164f979b6002334d1030e6c76a9d214e.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_91_mp4-0_jpg.rf.a4bee1e79b76cdd7d737d8aa930e506e.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_91_mp4-1_jpg.rf.cb696a98fb0b78d9abf9699e81bd814d.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00579_3281b56c.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_91_mp4-4_jpg.rf.3ac5c84a54372de4e3d804efaa7a1c2d.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0346_f52b939f.png",
+      "candidate": "dataset/raw/pipeline_leakage/wp_91_mp4-4_jpg.rf.b8c15c37429ab2378d9724b4b7613f91.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0473_3c239129.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_91_mp4-4_jpg.rf.cd8ecc0a8d5c7ed0c3df525ee2cfae2e.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikicat_0190_8cd006fb.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_91_mp4-6_jpg.rf.6466e32027b9280ec5f36f46457d735e.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0160_a7c286f1.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_91_mp4-7_jpg.rf.e72bb3682bb750969076bdb8866b9f49.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_91_mp4-12_jpg.rf.5bed099814a4d28559742341055b9352.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_91_mp4-8_jpg.rf.25d5035f4d596724053edb490afc3980.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_91_mp4-8_jpg.rf.258734804bc2b1ee7db66269ce790ba1.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_91_mp4-8_jpg.rf.3cc81647eadfa12af0d1e6db7c42e0e8.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_download-10-_jpeg_jpg.rf.d502052fb0c0933b81c3026e9350feec.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_download-10-_jpeg_jpg.rf.fdad398f648c484ea5f6f90ef13f1bc8.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/no_water_problem_005_bb5d9b28.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_download-2-_jpeg_jpg.rf.cef19a695ba0cc57703bfe4022bd4450.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00705_21fee289.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_download-2-_jpeg_jpg.rf.f6054cd8a00a8bff1bf570c44c01e3ab.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0102_4948a6f6.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_download-3-_jpeg_jpg.rf.ea61ad4816b9f495fa2608fa057f3d9e.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00645_1728b50f.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_download-8-_jpeg_jpg.rf.340220273bf5d1a3e0d3c16666fb9733.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0075_5fbfecbd.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_download-9-_jpeg_jpg.rf.3e1a8f4591800f480451ac80891807aa.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00590_23ad6b3d.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-1-_jpeg_jpg.rf.5b96c00fc6143b20b9029095185d6e63.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_download-3-_jpeg_jpg.rf.f81de2f21bed6bddcfa207562b18f21a.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-10-_jpeg_jpg.rf.42bf9c3998f407987b2620f950640628.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0434_e9857f7f.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-10-_jpeg_jpg.rf.749f012c21cb19f223a1239fbe4074f9.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_download-3-_jpeg_jpg.rf.f81de2f21bed6bddcfa207562b18f21a.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-10-_jpeg_jpg.rf.795e963665d86627eefde8d09f408f5e.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_333_mp4-9_jpg.rf.94a4b3c94336dda7d8eb3093506ad0a8.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-10-_jpeg_jpg.rf.b6bfe9d9b4d32f2ccbc9f282362eb0af.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_91_mp4-7_jpg.rf.e72bb3682bb750969076bdb8866b9f49.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-12-_jpeg_jpg.rf.378aac838433dcc00627e1eb10bf7cbc.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00590_23ad6b3d.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-13-_jpeg_jpg.rf.95565635caa8212baf38ca304bf973c9.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-14-_jpeg_jpg.rf.4df7f2121a0856f86e5ca290389f4847.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-14-_jpeg_jpg.rf.d38dd410fb086e5af7c14fc494c3a533.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-15-_jpeg_jpg.rf.86bcb5da0a74eef04065c9701b7aeee7.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-15-_jpeg_jpg.rf.ba80e36edc1d3cc76fdbd0d435991109.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0614_d97763cc.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-17-_jpeg_jpg.rf.3d052cf1380f2011899cf38975257318.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-17-_jpeg_jpg.rf.7900e010c7294164bf1d5fe7c90ee1e2.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-17-_jpeg_jpg.rf.c046fc8538da3c35e168b114662b5b74.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikicat_0190_8cd006fb.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-18-_jpeg_jpg.rf.17d1e97b357c877837ea8eeb4333a11b.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00723_c2c75564.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-18-_jpeg_jpg.rf.48bf7669593d87e2057db540712dab99.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0067_95850895.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-18-_jpeg_jpg.rf.b20585e15973f1177fa62bc8a2d371ab.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0437_0faf907a.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-18-_jpeg_jpg.rf.f14d6b6120f8c4d1f1fd96f7b019f269.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0102_4948a6f6.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-2-_jpeg_jpg.rf.8dcbcd979ee1f513c48477528396bf1d.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/no_water_problem_005_bb5d9b28.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-20-_jpeg_jpg.rf.7e4e4e83d6dc83eddc56b9f01cd4a77c.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-21-_jpeg_jpg.rf.33244c1a82eeac576aa84af893436f5c.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-21-_jpeg_jpg.rf.b912b4cbf2f80d85777766ef4c236b23.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_222_mp4-6_jpg.rf.ba520d22900ab0fd6b9e5372be017b38.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-22-_jpeg_jpg.rf.82dbce888dbb7c641c7d170c0da3119d.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_11_mp4-7_jpg.rf.c5ba0a77f8873cc38c5a9ed980ab9e64.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-23-_jpeg_jpg.rf.66a4f3ef2ebe329be1835bbe5de38790.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00705_21fee289.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-23-_jpeg_jpg.rf.a172875bc85199538f4eb2b3b6a7dd48.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-15-_jpeg_jpg.rf.24a3f8dfc2511534f0f89afbc72058b5.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-24-_jpeg_jpg.rf.67fc513a99f0a12f9e0bfeb63be3cdc9.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-24-_jpeg_jpg.rf.52e7522d409c6b94d0e8fd32000b6717.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-24-_jpeg_jpg.rf.9785c7cb80c2c64237254854f93f354f.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0346_f52b939f.png",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-24-_jpeg_jpg.rf.aa23be3eee95d56fe0b829b8e92af7cd.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_11_mp4-4_jpg.rf.c23f907875a7456d9e0bae36a2e4ecca.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-25-_jpeg_jpg.rf.0589b0772b2b71e5b07278e6899359ec.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_91_mp4-9_jpg.rf.81965fc2724ef6315ad45d41ff274bef.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-25-_jpeg_jpg.rf.2fb40730eee92d3b1e0f66dc4f4becd2.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0387_07acfd19.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-26-_jpeg_jpg.rf.64d1dd6a381ccae6510df7aa32bb6967.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00630_7d9faced.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-27-_jpeg_jpg.rf.3a8b321afbb8d249c99bbee985ae8a23.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0461_a7cf867d.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-27-_jpeg_jpg.rf.427a84aa70599425beac77732dbb7c91.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0287_cbcf0e35.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-27-_jpeg_jpg.rf.4a3b547b19f00c8eba2088e5db41e71c.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-29-_jpeg_jpg.rf.089c6b181ca25082d3ec5d35bf073ead.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-29-_jpeg_jpg.rf.0aec76323f942fd0aa851f4dd5cc64a6.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-10-_jpeg_jpg.rf.749f012c21cb19f223a1239fbe4074f9.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-29-_jpeg_jpg.rf.1d2893bf25692f06c06710d4fd236a14.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-29-_jpeg_jpg.rf.8bdc75d7dccfe381384ad4fb7dad4160.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-29-_jpeg_jpg.rf.8ca3e2b2240268c55a8d58cef9c7acfa.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_download-18-_jpeg_jpg.rf.0127fa60153492aaa975e22659251fec.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-3-_jpeg_jpg.rf.4f198f31b517a1ddb4ff0c3ee5a0e154.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00590_23ad6b3d.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-30-_jpeg_jpg.rf.09b59f3e9c95e72c41014b6f1486f0f9.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00645_1728b50f.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-31-_jpeg_jpg.rf.af6e6454ea54b45f41c972813e3ecbee.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_download-8-_jpeg_jpg.rf.233ae4cc2d7e948cac42efe2472091c5.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-33-_jpeg_jpg.rf.3f953611c799aad7b1f02c2d0704d40a.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-33-_jpeg_jpg.rf.14275437840a7abf9f34991a9629623f.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-33-_jpeg_jpg.rf.775a701d96fb526b9d33e59cc20c23c0.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0067_95850895.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-35-_jpeg_jpg.rf.82c1a4bae9c8eb9cce6b1194ab1a2e4e.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-35-_jpeg_jpg.rf.54528f09432ff0b6c4cf61a391b51a12.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-35-_jpeg_jpg.rf.85512ff6f14952585d567a969a08f7ad.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_222_mp4-3_jpg.rf.6d48ab1da3fe694acb8b693e15e20c14.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-35-_jpeg_jpg.rf.8eb7c89372036912deececa24c10826d.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00645_1728b50f.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-38-_jpeg_jpg.rf.0dde3a372e9f4d2abda5cc231fb8f86f.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0263_6735bc42.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-38-_jpeg_jpg.rf.7118b7ab69be645da31f6fe7dd99a003.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_download-3-_jpeg_jpg.rf.f81de2f21bed6bddcfa207562b18f21a.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-38-_jpeg_jpg.rf.d98c40e3614af001556e8e58f8c91de7.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_90_mp4-9_jpg.rf.f79419340c5fc68abf5fb3adc7d8fe56.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-39-_jpeg_jpg.rf.61958251093c4b12e0253cfe59bba8f3.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-18-_jpeg_jpg.rf.36049125d7a60935bee528a7ac9be4b3.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-39-_jpeg_jpg.rf.6eda06cf0409ba191c6c8f939579cb91.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_90_mp4-9_jpg.rf.f79419340c5fc68abf5fb3adc7d8fe56.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-39-_jpeg_jpg.rf.8de89f1678cbac086b7c1270e1247af6.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-1-_jpeg_jpg.rf.cce5dc73b88b5123163e972eefa4f47d.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-39-_jpeg_jpg.rf.cca492cb447a53ddd05277ba0a1bf134.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-38-_jpeg_jpg.rf.d98c40e3614af001556e8e58f8c91de7.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-40-_jpeg_jpg.rf.191bab60a3699c7565c95c603137ea5b.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-1-_jpeg_jpg.rf.d5151c6cbee5ced4a8b0858fce802d03.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-40-_jpeg_jpg.rf.ff50d8f4f7f934a40a9950e26139f346.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-39-_jpeg_jpg.rf.6eda06cf0409ba191c6c8f939579cb91.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-41-_jpeg_jpg.rf.1f9fdfec17627821a76bb36f26a49c0d.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-1-_jpeg_jpg.rf.5b96c00fc6143b20b9029095185d6e63.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-41-_jpeg_jpg.rf.795a7f2a47d2296a937cbda3d716032f.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikicat_0288_10bb4207.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-42-_jpeg_jpg.rf.1b51dcdbcfe42531288583138928c9f5.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-10-_jpeg_jpg.rf.749f012c21cb19f223a1239fbe4074f9.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-44-_jpeg_jpg.rf.8bb6a484a95e5ff295f307e0387df874.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0437_0faf907a.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-45-_jpeg_jpg.rf.e1c89b0db95ddbdead5aed5e25bebc50.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-47-_jpeg_jpg.rf.058a949978d7a6b94b4b78a6571f30b9.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-47-_jpeg_jpg.rf.90731db02c7dcede3303fe6567503cfa.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0473_3c239129.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-50-_jpeg_jpg.rf.7c20f0c730f4a1f36e162df445cc1f64.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0473_3c239129.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-52-_jpeg_jpg.rf.b1956a5720dc8bb07d779dbdcfe9af81.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-53-_jpeg_jpg.rf.465aee0aa14aad886c375726c074e54d.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-53-_jpeg_jpg.rf.de5874cebb532f74e114be7d0e0e6a17.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-2-_jpeg_jpg.rf.8dcbcd979ee1f513c48477528396bf1d.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-57-_jpeg_jpg.rf.01b0ad6b50d3334211e5b0226e3d89d1.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0187_87f76174.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-57-_jpeg_jpg.rf.56769ff9bcf0351abcd071758aa34860.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_333_mp4-9_jpg.rf.94a4b3c94336dda7d8eb3093506ad0a8.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-57-_jpeg_jpg.rf.cb14598638eb8c192da3e443c5b61689.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_download-3-_jpeg_jpg.rf.f81de2f21bed6bddcfa207562b18f21a.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-6-_jpeg_jpg.rf.4382281d3fe3834a8e0c6e4070365ade.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_download-3-_jpeg_jpg.rf.f81de2f21bed6bddcfa207562b18f21a.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-6-_jpeg_jpg.rf.63f3ca2bd7e0246d93dcec174366c74c.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00705_21fee289.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-7-_jpeg_jpg.rf.98bfd54314bedb4b55b1ec3dfdcffe8c.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_74_mp4-39_jpg.rf.b0b42b364f4f9d2efffdbfed68a29b37.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-7-_jpeg_jpg.rf.af38fdcd24a811376831aacd60b649c9.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_90_mp4-9_jpg.rf.f79419340c5fc68abf5fb3adc7d8fe56.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-8-_jpeg_jpg.rf.0d0a6b9f7fb59dac4bf3912088a901a1.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0287_cbcf0e35.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-8-_jpeg_jpg.rf.1f4814cced2d424cb836d2b8d95c4bac.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-30-_jpeg_jpg.rf.466ce8d6523f3e85b76f23a761206782.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-9-_jpeg_jpg.rf.24f28eec636f25314b821133ea2535b9.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0187_87f76174.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-9-_jpeg_jpg.rf.62853ba2a6e4f7d5373701118d7542a1.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0473_3c239129.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-9-_jpeg_jpg.rf.7935352e823e00186b3125422e4fa4b3.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-10-_jpeg_jpg.rf.749f012c21cb19f223a1239fbe4074f9.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-9-_jpeg_jpg.rf.91991134944860cb8982d75fdda79f0e.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0473_3c239129.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images-9-_jpeg_jpg.rf.f85d06782b7afa0eb6cb2073ec448e46.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-2-_jpeg_jpg.rf.8dcbcd979ee1f513c48477528396bf1d.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images_jpeg_jpg.rf.8c9a8dbd8674ad62171ead135cc67d28.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images_jpeg_jpg.rf.273993d2dd2dfd9bc9439940d8e14e21.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_images_jpeg_jpg.rf.e1f4f1ed8ba24ca6a34cb91a5182470e.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-33-_jpeg_jpg.rf.3f953611c799aad7b1f02c2d0704d40a.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_istockphoto-1306345532-612x612_jpg.rf.b0ecc664b53d1f8f33d14104f396736a.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_download-9-_jpeg_jpg.rf.bdccb82e28feae6587c91b2ac1f50e06.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_istockphoto-1326704647-612x612_jpg.rf.2f8e6d2b94955142068597fa7100e01d.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_download-9-_jpeg_jpg.rf.bdccb82e28feae6587c91b2ac1f50e06.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_istockphoto-1326704647-612x612_jpg.rf.5b43e322af8c298b0b4826241a902b8b.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikimedia_0116_3ce592a5.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_istockphoto-147703797-612x612_jpg.rf.d09736ce455b4322132b356b61d873ad.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikicat_0190_8cd006fb.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_istockphoto-147703797-612x612_jpg.rf.ee5786548b791cfd69ebda928a832114.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_333_mp4-2_jpg.rf.2d909e70af0baf9d4e52914ae8826d3f.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_istockphoto-147703797-612x612_jpg.rf.f36cda4f08e0d78e80b80203b1c96a7c.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_download-19-_jpeg_jpg.rf.a2b8dd523291d87144979f3913c834bd.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_istockphoto-172197760-612x612_jpg.rf.13032512b6d8e296780361275fb5b07b.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_74_mp4-20_jpg.rf.be50e8eebba914af8a8a6494577e359e.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_istockphoto-172197760-612x612_jpg.rf.65f499042c64e58ef55513c84777df73.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-13-_jpeg_jpg.rf.95565635caa8212baf38ca304bf973c9.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_istockphoto-172197760-612x612_jpg.rf.95f2f4e27beb305d1ffc348c3e035fd5.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikimedia_0077_2a1cdcec.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_Screenshot-2023-07-13-114845_jpg.rf.59fac1e6bfdfece9ddda858f3586407d.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00684_944895d5.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_Screenshot-2023-07-13-115033_jpg.rf.154e209e6cc497fe55a3ccd82c40e280.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-27-_jpeg_jpg.rf.427a84aa70599425beac77732dbb7c91.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_Screenshot-2023-07-13-115105_jpg.rf.40c698d8f850b03873001cb7e71b0013.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_WhatsApp-Image-2023-07-13-at-15-03-32_jpg.rf.53f127a0ecb8f27e3ff3824200bb44d3.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Image-2023-07-13-at-15-03-32_jpg.rf.bea04d9b5345467ff4e0d6a022ba63e0.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-14_34_01_mp4-11_jpg.rf.8bec7c59a5bbe64ddefdbdd064e97e02.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-14_34_01_mp4-11_jpg.rf.9c6a64c869df7544934166b0714bab00.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikicat_0268_9aa2680e.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-14_34_01_mp4-12_jpg.rf.89ef40ecf9d323290ae9aa7f61acff34.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_74_mp4-26_jpg.rf.053ceaa314a15787b77dafc9510be80e.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-14_34_01_mp4-17_jpg.rf.ea4a7df4b042cb15250c8207d44f3650.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikimedia_0135_1ab195b3.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-14_34_01_mp4-19_jpg.rf.34d063a9afeee6f3b95c22e5e3e61fff.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_74_mp4-44_jpg.rf.570c436969c3aca123bcb65c2ae4e42f.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-14_34_01_mp4-19_jpg.rf.9bd4cdc98a7000c14c929a4fcb5060b7.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_222_mp4-7_jpg.rf.860968f0c29999aaa59624d815d0b5a0.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-14_34_01_mp4-19_jpg.rf.b279e7a8d99c0c9d3bc0a6009fa3764e.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0437_0faf907a.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-14_34_01_mp4-21_jpg.rf.760420ecd0a97989ba0fa967e5900ca0.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00579_3281b56c.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-14_34_01_mp4-24_jpg.rf.66b7d00883d86f4e2de92097c1c350f4.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-14_34_01_mp4-1_jpg.rf.e4f6a530a5a38a0980a8bbff781e082a.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-14_34_01_mp4-2_jpg.rf.03f42978169751becacf962d9d08aece.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-14_34_01_mp4-1_jpg.rf.e4f6a530a5a38a0980a8bbff781e082a.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-14_34_01_mp4-3_jpg.rf.315c26d2595102566b378528046c6a9c.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-14_34_01_mp4-5_jpg.rf.08ba98d060f2ca540f6f2d35604878e5.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-14_34_01_mp4-5_jpg.rf.659ae149b9ad4b703e4919fb07b3d9f9.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_11_mp4-1_jpg.rf.9a132f8c0f12bcb2f90f3041692230da.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_34_mp4-0_jpg.rf.402d9cbc6220b4b741dccaefe3a88002.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-13-_jpeg_jpg.rf.95565635caa8212baf38ca304bf973c9.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_34_mp4-11_jpg.rf.7a4031ee9d2f4ad6f1505f6f5df082f5.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_11_mp4-1_jpg.rf.9a132f8c0f12bcb2f90f3041692230da.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_34_mp4-12_jpg.rf.049d4cc7b93ce89033d5b63bbc0f87fd.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_333_mp4-2_jpg.rf.2d909e70af0baf9d4e52914ae8826d3f.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_34_mp4-13_jpg.rf.7414e732080a923f420df1cc05964c96.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_11_mp4-4_jpg.rf.c23f907875a7456d9e0bae36a2e4ecca.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_34_mp4-14_jpg.rf.e33373b7ca55013bcf7b9c8781393ea3.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-5-_jpeg_jpg.rf.c8f6814ca4b8f8c5f34b7b1983376563.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_34_mp4-8_jpg.rf.21749f54c5621096ed6f990c8612a269.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_35_mp4-0_jpg.rf.3b5de846b94eb3c28fae37c4cf82c507.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_35_mp4-0_jpg.rf.ed65e113face37cdd923f88cd1581a8d.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-21-_jpeg_jpg.rf.cf981303dae91fc5c4666deee6b28066.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_35_mp4-3_jpg.rf.763c0ca72805b03be33332ff53a4e108.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_90_mp4-9_jpg.rf.f79419340c5fc68abf5fb3adc7d8fe56.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_36_mp4-0_jpg.rf.bfdf0f20be1826307185c8f1beca53bc.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_222_mp4-8_jpg.rf.2b6d1401cc0a37b106752444609278d0.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_36_mp4-1_jpg.rf.8b2498e733bbb1cf560d354c8053ae35.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_222_mp4-7_jpg.rf.860968f0c29999aaa59624d815d0b5a0.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_36_mp4-3_jpg.rf.455b3a48d240a50f7b3cd29aece7d950.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_11_mp4-7_jpg.rf.c5ba0a77f8873cc38c5a9ed980ab9e64.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_36_mp4-4_jpg.rf.62a86336ab7096fb0b68038cf52f99c3.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00684_944895d5.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_36_mp4-4_jpg.rf.d9bf6751a826cc9e020a4586d80a855b.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_333_mp4-2_jpg.rf.2d909e70af0baf9d4e52914ae8826d3f.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_36_mp4-5_jpg.rf.8421f97d5a761ecb2ddfd37955492c86.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_36_mp4-6_jpg.rf.2335f678be0f49a72cab6fdcb4af5b60.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_36_mp4-6_jpg.rf.311756bea42c3145ec8ab56a9caecce0.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikimedia_0077_2a1cdcec.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_37_mp4-2_jpg.rf.8cac7d3c4cb0b33002272b950e9a3a16.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-14_34_01_mp4-19_jpg.rf.9bd4cdc98a7000c14c929a4fcb5060b7.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_37_mp4-4_jpg.rf.9e9da1f60f7ed1301b886ba47b943372.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_4_jpg.rf.06a70c96e285ff5cba7ef8fa64388a1a.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_46_mp4-10_jpg.rf.f6d24036b278668eead3d0d4c3a3407e.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-40-_jpeg_jpg.rf.fadc6d062be399a5beabdd7fc5ed9fe1.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_46_mp4-11_jpg.rf.61dc9991ea8775cb290a0670b1ff20c3.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_46_mp4-12_jpg.rf.36948cd4fc0b08bef6edd05aeaa59f02.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_46_mp4-12_jpg.rf.7bf6a010fffa61f335b4ea4c21bbaf4d.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikimedia_0081_2c16cc2a.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_46_mp4-14_jpg.rf.9e7272dbbc6d40de172a072c1365afcb.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-21-_jpeg_jpg.rf.cf981303dae91fc5c4666deee6b28066.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_46_mp4-3_jpg.rf.7a6e2d667858bdc21929cc385f4b624f.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_74_mp4-15_jpg.rf.93c89044bb2d2b790f2ae86408f25b2d.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_46_mp4-3_jpg.rf.dd9d12772114807f95e94f8d51507bc6.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_46_mp4-4_jpg.rf.532d1532e2e300e7aa08c6eda8f479a4.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_47_mp4-4_jpg.rf.3f698ea9425b7f1286903b00c970e114.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-5_mp4-1_jpg.rf.49cd11661b5e4ebb314dc6a4d914c6e5.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-5_mp4-1_jpg.rf.cc77780365fddbf1ba2ad7501133cda8.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_333_mp4-2_jpg.rf.2d909e70af0baf9d4e52914ae8826d3f.jpg",
+      "candidate": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-5_mp4-3_jpg.rf.4bed93fe527ae75d3958e99a293ec1c8.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/tank_leakage_overflow/tank_leakage_overflow_015_e0817fc9.jpg",
+      "candidate": "dataset/raw/tank_leakage_overflow/tank_leakage_overflow_wikimedia_0030_57bb407f.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_36_mp4-4_jpg.rf.d9bf6751a826cc9e020a4586d80a855b.jpg",
+      "candidate": "dataset/raw/tank_leakage_overflow/tank_leakage_overflow_wikimedia_0043_88d893a3.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0058_2c72d98e.jpg",
+      "candidate": "dataset/raw/tank_leakage_overflow/tank_leakage_overflow_wikimedia_0053_a7c11300.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0346_f52b939f.png",
+      "candidate": "dataset/raw/tank_leakage_overflow/tank_leakage_overflow_wikimedia_0125_0ac5ce68.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_90_mp4-9_jpg.rf.f79419340c5fc68abf5fb3adc7d8fe56.jpg",
+      "candidate": "dataset/raw/tank_leakage_overflow/tank_leakage_overflow_wikimedia_0138_4ad7fa9e.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00723_c2c75564.jpg",
+      "candidate": "dataset/raw/tank_leakage_overflow/tank_leakage_overflow_wikimedia_0141_d895642b.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00623_8133e644.jpg",
+      "candidate": "dataset/raw/tank_leakage_overflow/tank_leakage_overflow_wikimedia_0151_dc4bcf0a.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00579_3281b56c.jpg",
+      "candidate": "dataset/raw/tap_faucet_leakage/tap_faucet_leakage_wikicat_0237_7b935670.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0437_0faf907a.jpg",
+      "candidate": "dataset/raw/tap_faucet_leakage/tap_faucet_leakage_wikimedia_0041_4f01445d.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/tap_faucet_leakage/tap_faucet_leakage_wikimedia_0047_2f352f03.jpg",
+      "candidate": "dataset/raw/tap_faucet_leakage/tap_faucet_leakage_wikimedia_0062_d7e52dac.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/tap_faucet_leakage/tap_faucet_leakage_wikimedia_0067_99b2e7d8.jpg",
+      "candidate": "dataset/raw/tap_faucet_leakage/tap_faucet_leakage_wikimedia_0070_a5abd21b.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/tap_faucet_leakage/tap_faucet_leakage_wikimedia_0137_f54cf37e.jpg",
+      "candidate": "dataset/raw/tap_faucet_leakage/tap_faucet_leakage_wikimedia_0143_e1758149.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/tap_faucet_leakage/tap_faucet_leakage_wikimedia_0139_941d393a.jpg",
+      "candidate": "dataset/raw/tap_faucet_leakage/tap_faucet_leakage_wikimedia_0145_4edb3309.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/tap_faucet_leakage/tap_faucet_leakage_wikicat_0267_d1a694d2.jpg",
+      "candidate": "dataset/raw/tap_faucet_leakage/tap_faucet_leakage_wikimedia_0164_7f1c670e.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_062_7763e629.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_063_8c6bfb0e.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00590_23ad6b3d.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_100_2e2d0e60.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00684_944895d5.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_1026_85e2a586.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_222_mp4-6_jpg.rf.ba520d22900ab0fd6b9e5372be017b38.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_1041_f37735e8.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00579_3281b56c.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_1047_594403b0.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0182_590746da.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_1065_fa6e2e12.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_46_mp4-3_jpg.rf.7a6e2d667858bdc21929cc385f4b624f.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_108_19350e95.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0434_e9857f7f.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_114_d03b6979.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikicat_0190_8cd006fb.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_124_bbcb26bd.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00579_3281b56c.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_135_84be9e58.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00579_3281b56c.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_137_5a6c877b.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0358_9dc628fe.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_141_1be57226.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00579_3281b56c.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_165_1b60251a.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0437_0faf907a.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_184_1ab3902f.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00579_3281b56c.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_190_282ac766.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikicat_0190_8cd006fb.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_202_bbcca1f7.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0367_46d09eb8.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_206_1ae3676d.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00590_23ad6b3d.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_212_6198529a.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikimedia_0116_3ce592a5.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_220_6d54c3df.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_91_mp4-7_jpg.rf.e72bb3682bb750969076bdb8866b9f49.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_227_5f63165e.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0614_d97763cc.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_22_f605d2c9.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0434_e9857f7f.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_267_d09569c4.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00579_3281b56c.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_276_76cdfd72.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0387_07acfd19.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_290_c8d74d7b.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-14_34_01_mp4-21_jpg.rf.760420ecd0a97989ba0fa967e5900ca0.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_291_72c7711a.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_download-3-_jpeg_jpg.rf.f81de2f21bed6bddcfa207562b18f21a.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_302_68c70271.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00684_944895d5.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_307_615d7b0a.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikimedia_0143_bcfdc9aa.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_312_5b5f9bf2.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-13-_jpeg_jpg.rf.95565635caa8212baf38ca304bf973c9.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_313_796d6b35.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_Screenshot-2023-07-13-115033_jpg.rf.154e209e6cc497fe55a3ccd82c40e280.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_315_6e83e090.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_333_mp4-2_jpg.rf.2d909e70af0baf9d4e52914ae8826d3f.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_320_c7b344a0.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_74_mp4-44_jpg.rf.570c436969c3aca123bcb65c2ae4e42f.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_339_bb9be245.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-3-_jpeg_jpg.rf.4f198f31b517a1ddb4ff0c3ee5a0e154.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_33_5eb74703.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00590_23ad6b3d.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_344_ca44dea7.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00705_21fee289.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_356_851dc880.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00579_3281b56c.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_402_43989e07.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_022_8f1d7aeb.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_41_43724939.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikicat_0190_8cd006fb.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_420_e842c400.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/drainage_sewage_overflow/drainage_sewage_overflow_wikimedia_0067_95850895.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_427_94b5bc26.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0437_0faf907a.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_434_70fa8d0a.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00645_1728b50f.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_440_37319fa4.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_37_mp4-2_jpg.rf.8cac7d3c4cb0b33002272b950e9a3a16.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_441_a7e4cd3a.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_picsum_128_92ee405d.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_456_586ce791.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0437_0faf907a.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_457_b58d6bae.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-27-_jpeg_jpg.rf.4a3b547b19f00c8eba2088e5db41e71c.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_476_a704ed48.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_picsum_270_047a227a.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_481_5249b214.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/tap_faucet_leakage/tap_faucet_leakage_wikimedia_0064_96ca5468.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_488_f3fb5161.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0437_0faf907a.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_494_39046f63.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_picsum_476_a704ed48.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_505_54643ffd.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_download-3-_jpeg_jpg.rf.f81de2f21bed6bddcfa207562b18f21a.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_52_7eb06680.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikicat_0190_8cd006fb.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_537_ad56ab9f.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0437_0faf907a.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_53_76750d4e.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikimedia_0087_3f61225b.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_544_8f76c5b1.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00645_1728b50f.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_552_fdb2c2b6.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0287_cbcf0e35.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_600_6b821c9a.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_333_mp4-8_jpg.rf.0575694cf73cebeb7bfce6d3314e1e64.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_602_520e3a06.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0437_0faf907a.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_643_f68e989b.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_46_mp4-10_jpg.rf.f6d24036b278668eead3d0d4c3a3407e.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_646_34a76957.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-13-_jpeg_jpg.rf.95565635caa8212baf38ca304bf973c9.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_653_c7b1a7bf.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-10-_jpeg_jpg.rf.749f012c21cb19f223a1239fbe4074f9.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_675_01910c2a.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-50-_jpeg_jpg.rf.7c20f0c730f4a1f36e162df445cc1f64.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_679_4342a8f3.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00645_1728b50f.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_682_8dab3072.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_333_mp4-8_jpg.rf.0575694cf73cebeb7bfce6d3314e1e64.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_690_22b647ce.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_11_mp4-2_jpg.rf.490209b5b71dcd516e5941dafb2a6f3f.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_715_4fb04bc8.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0434_e9857f7f.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_721_2da140e7.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_333_mp4-2_jpg.rf.2d909e70af0baf9d4e52914ae8826d3f.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_723_33a1761a.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0434_e9857f7f.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_738_6d9a0c1b.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-14_34_01_mp4-21_jpg.rf.760420ecd0a97989ba0fa967e5900ca0.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_741_fb556ba7.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_picsum_610_6b4023e9.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_774_5cb4af1d.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_picsum_273_86783ca2.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_784_2b3c762a.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00579_3281b56c.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_825_cc025006.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00579_3281b56c.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_826_693a04e6.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0160_a7c286f1.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_828_e22b84d8.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-13-_jpeg_jpg.rf.95565635caa8212baf38ca304bf973c9.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_845_a51cd05d.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikicat_0190_8cd006fb.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_848_c0df71c2.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00579_3281b56c.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_852_ff238987.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikicat_0190_8cd006fb.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_873_048499bf.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00705_21fee289.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_876_2c4c6416.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00579_3281b56c.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_881_68775714.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_333_mp4-2_jpg.rf.2d909e70af0baf9d4e52914ae8826d3f.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_893_aa6e00b1.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00705_21fee289.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_896_c23f7727.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00723_c2c75564.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_89_1334c5aa.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00684_944895d5.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_903_6134bfd2.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_007_d86669ec.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_911_632ef8c3.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-10-_jpeg_jpg.rf.749f012c21cb19f223a1239fbe4074f9.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_913_76a10315.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0101_d2aee2b8.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_928_7d2e5ddb.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0269_f85620d6.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_92_c21e4168.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-15-_jpeg_jpg.rf.f52ef3b7aea8cba68d6353a786cda17f.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_941_d0d5f9f8.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_picsum_344_ca44dea7.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_950_1aa98b8d.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-35-_jpeg_jpg.rf.82c1a4bae9c8eb9cce6b1194ab1a2e4e.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_953_2a3d0cea.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_download-3-_jpeg_jpg.rf.f81de2f21bed6bddcfa207562b18f21a.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_962_ec226fb8.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_91_mp4-4_jpg.rf.b8c15c37429ab2378d9724b4b7613f91.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_974_9944521d.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-20-_jpeg_jpg.rf.7e4e4e83d6dc83eddc56b9f01cd4a77c.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_985_9448d3b4.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_picsum_638_01398c12.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_986_70aa72df.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-18-_jpeg_jpg.rf.48bf7669593d87e2057db540712dab99.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_990_59b9d2cd.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_download-3-_jpeg_jpg.rf.f81de2f21bed6bddcfa207562b18f21a.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_picsum_994_e070bbc3.jpg",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikicat_0478_8c088fbc.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_wikicat_0484_1560659e.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikicat_0478_8c088fbc.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_wikicat_0485_1f95e5f2.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikicat_0491_b73efc2e.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_wikicat_0494_97871d95.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00579_3281b56c.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_wikicat_0509_cf1b3c08.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikicat_0608_7c7350e5.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_wikicat_0609_ecf7af80.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-38-_jpeg_jpg.rf.3b3de5f0ec3233870cd665a432063206.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_wikicat_0623_0cc84786.png",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00705_21fee289.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_wikicat_0627_4dac2117.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikimedia_0156_b884be21.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_wikimedia_0157_06198d94.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikimedia_0204_21802284.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_wikimedia_0212_d831d43d.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikimedia_0218_c4cd4e2a.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_wikimedia_0227_4e3c5983.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikimedia_0218_c4cd4e2a.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_wikimedia_0233_894817dc.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikimedia_0220_f30d4df4.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_wikimedia_0239_e6678c50.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikimedia_0328_3d29923d.png",
+      "candidate": "dataset/raw/unrelated/unrelated_wikimedia_0329_4d4169b5.png",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikimedia_0328_3d29923d.png",
+      "candidate": "dataset/raw/unrelated/unrelated_wikimedia_0332_ebdd66b8.png",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikimedia_0328_3d29923d.png",
+      "candidate": "dataset/raw/unrelated/unrelated_wikimedia_0334_deb2e641.png",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikimedia_0328_3d29923d.png",
+      "candidate": "dataset/raw/unrelated/unrelated_wikimedia_0335_476e9343.png",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikimedia_0328_3d29923d.png",
+      "candidate": "dataset/raw/unrelated/unrelated_wikimedia_0336_fe939fa6.png",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikimedia_0328_3d29923d.png",
+      "candidate": "dataset/raw/unrelated/unrelated_wikimedia_0337_817f4d88.png",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikimedia_0328_3d29923d.png",
+      "candidate": "dataset/raw/unrelated/unrelated_wikimedia_0345_1d55306c.png",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikimedia_0328_3d29923d.png",
+      "candidate": "dataset/raw/unrelated/unrelated_wikimedia_0346_1ddd4888.png",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikimedia_0328_3d29923d.png",
+      "candidate": "dataset/raw/unrelated/unrelated_wikimedia_0347_dc53da9c.png",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikimedia_0353_26282273.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_wikimedia_0367_eb881dad.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0402_8e5c99f9.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_wikimedia_0409_2785285b.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikimedia_0445_6a95089f.png",
+      "candidate": "dataset/raw/unrelated/unrelated_wikimedia_0450_52556720.png",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikimedia_0445_6a95089f.png",
+      "candidate": "dataset/raw/unrelated/unrelated_wikimedia_0452_39d6c293.png",
+      "similarity": 0.9688,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikimedia_0237_cc1bce31.jpg",
+      "candidate": "dataset/raw/unrelated/unrelated_wikimedia_0637_0c550f15.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_74_mp4-38_jpg.rf.7423296095c4d5ef6f32ef491f84608f.jpg",
+      "candidate": "dataset/raw/water_wastage/water_wastage_wikimedia_0034_5a2ef813.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_222_mp4-8_jpg.rf.2b6d1401cc0a37b106752444609278d0.jpg",
+      "candidate": "dataset/raw/water_wastage/water_wastage_wikimedia_0054_3036dd95.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikimedia_0116_3ce592a5.jpg",
+      "candidate": "dataset/raw/water_wastage/water_wastage_wikimedia_0087_e6669472.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_picsum_852_ff238987.jpg",
+      "candidate": "dataset/raw/water_wastage/water_wastage_wikimedia_0119_f13a5a90.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/water_wastage/water_wastage_wikimedia_0134_e1119d3a.jpg",
+      "candidate": "dataset/raw/water_wastage/water_wastage_wikimedia_0138_0364227f.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-10-_jpeg_jpg.rf.749f012c21cb19f223a1239fbe4074f9.jpg",
+      "candidate": "dataset/raw/water_wastage/water_wastage_wikimedia_0185_6a8abe5d.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0342_057176dc.jpg",
+      "candidate": "dataset/raw/water_wastage/water_wastage_wikimedia_0195_7ec5339e.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/water_wastage/water_wastage_wikimedia_0251_221cfe09.jpg",
+      "candidate": "dataset/raw/water_wastage/water_wastage_wikimedia_0252_cb00729c.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_222_mp4-3_jpg.rf.6d48ab1da3fe694acb8b693e15e20c14.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikicat_0509_3986b2c4.jpg",
+      "similarity": 0.9531,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-18-_jpeg_jpg.rf.36049125d7a60935bee528a7ac9be4b3.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikicat_0527_b0cf7721.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_istockphoto-147703797-612x612_jpg.rf.f36cda4f08e0d78e80b80203b1c96a7c.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikicat_0548_f002b1fe.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikicat_0562_6c1c75eb.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikicat_0565_73dd57c2.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikicat_0563_8b171abc.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikicat_0566_62c007db.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikicat_0567_a44a6098.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikicat_0579_fada2270.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_333_mp4-2_jpg.rf.2d909e70af0baf9d4e52914ae8826d3f.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikicat_0628_471d97a7.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0614_d97763cc.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0035_4fd0a264.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/waterlogging_flooding/waterlogging_flooding_011_6b5b2688.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0070_bc96056a.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikicat_0437_0faf907a.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0093_5ff0f3e3.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-27-_jpeg_jpg.rf.4a3b547b19f00c8eba2088e5db41e71c.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0103_936fdd68.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0349_a7c088a6.png",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0109_971a975b.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00579_3281b56c.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0133_8e0e5465.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_openverse_0160_a7c286f1.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0134_24ee8219.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_picsum_852_ff238987.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0146_221577e8.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0224_11d4b92d.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0231_ec02d132.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikicat_00645_1728b50f.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0234_a2ad670f.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0208_f0912a85.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0243_a3e54edd.jpg",
+      "similarity": 0.9844,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_46_mp4-8_jpg.rf.e45a6c7b9bfab9965260571503bebbf4.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0257_e6f9b686.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-35-_jpeg_jpg.rf.8eb7c89372036912deececa24c10826d.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0261_8bec75b0.jpg",
+      "similarity": 0.9375,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0346_f52b939f.png",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0299_2fe19197.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_WhatsApp-Video-2023-07-13-at-15_03_35_mp4-3_jpg.rf.763c0ca72805b03be33332ff53a4e108.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0309_933b834d.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikicat_0190_8cd006fb.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0316_8b94357d.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/water_wastage/water_wastage_wikimedia_0195_7ec5339e.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0318_3abb3d6a.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikimedia_0116_3ce592a5.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0323_39e3384e.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikicat_0190_8cd006fb.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0340_921f2199.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/infrastructure_damage/infrastructure_damage_wikicat_0190_8cd006fb.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0343_5b5bbe63.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/normal_water_scene/normal_water_scene_wikimedia_0342_057176dc.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0344_fa50a340.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0349_a7c088a6.png",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0352_11642ccd.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/wp_images-13-_jpeg_jpg.rf.95565635caa8212baf38ca304bf973c9.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0353_daf1d919.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/pipeline_leakage/pipeline_leakage_wikimedia_0367_46d09eb8.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0363_45531cc3.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/unrelated/unrelated_wikicat_0570_6b218661.png",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0447_1d0f5b94.jpg",
+      "similarity": 0.9219,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0417_2ed6bb5d.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0449_dbd1c592.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    },
+    {
+      "original": "dataset/raw/waterlogging_flooding/waterlogging_flooding_008_29a0414e.jpg",
+      "candidate": "dataset/raw/waterlogging_flooding/waterlogging_flooding_wikimedia_0649_6516848a.jpg",
+      "similarity": 1.0,
+      "quarantined_to": null
+    }
+  ]
+}

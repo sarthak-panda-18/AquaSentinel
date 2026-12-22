@@ -1,0 +1,2 @@
+source_id,source_name,url,license,collection_date,notes
+wikimedia_commons_starter,Wikimedia Commons API,https://commons.wikimedia.org,CC / Public Domain,2026-12-21,Starter images fetched via fetch_wikimedia_dataset.py; require human verification before production training

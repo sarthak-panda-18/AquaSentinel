@@ -33,15 +33,21 @@ public class MlController {
     public ResponseEntity<Map<String, Object>> modelInfo() {
         return ResponseEntity.ok(Map.of(
                 "modelVersion", leakMlAnalyzer.getModelVersion(),
-                "architecture", "MobileNetV3-Small",
+                "architecture", "Hierarchical-ONNX",
                 "supportsSeverityClassification", leakMlAnalyzer.supportsSeverityClassification(),
                 "severityModelNote", leakMlAnalyzer.getSeverityModelNote(),
                 "recommendedThreshold", positiveThreshold,
-                "uncertainLowThreshold", uncertainLowThreshold
+                "uncertainLowThreshold", uncertainLowThreshold,
+                "qualityGateEnabled", true,
+                "taxonomy", java.util.List.of(
+                        "PIPELINE_LEAKAGE", "TAP_FAUCET_LEAKAGE", "TANK_LEAKAGE_OVERFLOW",
+                        "WATERLOGGING_FLOODING", "DRAINAGE_SEWAGE_OVERFLOW", "WATER_WASTAGE",
+                        "INFRASTRUCTURE_DAMAGE", "NO_WATER_PROBLEM", "UNRELATED", "UNCERTAIN"
+                )
         ));
     }
 
-    @PostMapping("/verify-leakage")
+    @PostMapping({"/verify-leakage", "/analyze"})
     public ResponseEntity<MlAnalysisResult> verifyLeakage(@RequestParam("file") MultipartFile file) throws IOException {
         fileStorageService.validateImage(file);
         return ResponseEntity.ok(leakMlAnalyzer.analyzeImage(file.getBytes()));

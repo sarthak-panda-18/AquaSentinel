@@ -1,0 +1,47 @@
+{
+  "total_split_images": 6621,
+  "excluded_uncertain": 0,
+  "random_seed": 42,
+  "split_counts": {
+    "train": 4635,
+    "validation": 992,
+    "test": 994
+  },
+  "per_split_category_distribution": {
+    "train": {
+      "DRAINAGE_SEWAGE_OVERFLOW": 239,
+      "INFRASTRUCTURE_DAMAGE": 265,
+      "NORMAL_WATER_SCENE": 519,
+      "PIPELINE_LEAKAGE": 1369,
+      "TANK_LEAKAGE_OVERFLOW": 151,
+      "TAP_FAUCET_LEAKAGE": 234,
+      "UNRELATED": 1149,
+      "WATERLOGGING_FLOODING": 454,
+      "WATER_WASTAGE": 255
+    },
+    "validation": {
+      "DRAINAGE_SEWAGE_OVERFLOW": 51,
+      "INFRASTRUCTURE_DAMAGE": 57,
+      "NORMAL_WATER_SCENE": 111,
+      "PIPELINE_LEAKAGE": 293,
+      "TANK_LEAKAGE_OVERFLOW": 32,
+      "TAP_FAUCET_LEAKAGE": 50,
+      "UNRELATED": 246,
+      "WATERLOGGING_FLOODING": 97,
+      "WATER_WASTAGE": 55
+    },
+    "test": {
+      "DRAINAGE_SEWAGE_OVERFLOW": 51,
+      "INFRASTRUCTURE_DAMAGE": 56,
+      "NORMAL_WATER_SCENE": 111,
+      "PIPELINE_LEAKAGE": 294,
+      "TANK_LEAKAGE_OVERFLOW": 33,
+      "TAP_FAUCET_LEAKAGE": 50,
+      "UNRELATED": 246,
+      "WATERLOGGING_FLOODING": 98,
+      "WATER_WASTAGE": 55
+    }
+  },
+  "insufficient_categories": {},
+  "incident_leakage_count": 0
+}

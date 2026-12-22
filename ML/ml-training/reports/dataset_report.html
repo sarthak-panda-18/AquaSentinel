@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>AquaSentinel Dataset Report</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; margin: 2rem; color: #212529; background: #f8f9fa; }
+  h1, h2 { color: #0a3622; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; margin-bottom: 1.5rem; }
+  .card { background: #fff; border: 1px solid #dee2e6; border-radius: 8px; padding: 1rem; }
+  .metric { font-size: 1.6rem; font-weight: 700; color: #0d6efd; }
+  .label { font-size: 0.85rem; color: #6c757d; }
+  table { border-collapse: collapse; width: 100%; background: #fff; }
+  th, td { border: 1px solid #dee2e6; padding: 0.5rem 0.75rem; text-align: left; }
+  th { background: #e9ecef; }
+</style>
+</head>
+<body>
+<h1>AquaSentinel ML Dataset Report</h1>
+<div class="grid">
+  <div class="card"><div class="metric">6621</div><div class="label">Total Raw Images</div></div>
+  <div class="card"><div class="metric">0</div><div class="label">Verified</div></div>
+  <div class="card"><div class="metric">6621</div><div class="label">Unverified</div></div>
+  <div class="card"><div class="metric">0</div><div class="label">Rejected</div></div>
+  <div class="card"><div class="metric">0 / 457</div><div class="label">Exact / Near Duplicates</div></div>
+  <div class="card"><div class="metric">0</div><div class="label">Missing Annotations</div></div>
+</div>
+
+<div class="card" style="margin-bottom:1.5rem;">
+  <h2>Category Distribution</h2>
+  <svg width="100%" viewBox="0 0 650 272" xmlns="http://www.w3.org/2000/svg"><text x="0" y="26" font-size="12" fill="#212529">PIPELINE_LEAKAGE</text><rect x="230" y="13" width="340" height="18" rx="3" fill="#0d6efd" /><text x="578" y="26" font-size="12" fill="#495057">1956</text><text x="0" y="54" font-size="12" fill="#212529">UNRELATED</text><rect x="230" y="41" width="285" height="18" rx="3" fill="#0d6efd" /><text x="523" y="54" font-size="12" fill="#495057">1641</text><text x="0" y="82" font-size="12" fill="#212529">NORMAL_WATER_SCENE</text><rect x="230" y="69" width="128" height="18" rx="3" fill="#0d6efd" /><text x="366" y="82" font-size="12" fill="#495057">741</text><text x="0" y="110" font-size="12" fill="#212529">WATERLOGGING_FLOODING</text><rect x="230" y="97" width="112" height="18" rx="3" fill="#0d6efd" /><text x="350" y="110" font-size="12" fill="#495057">649</text><text x="0" y="138" font-size="12" fill="#212529">INFRASTRUCTURE_DAMAGE</text><rect x="230" y="125" width="65" height="18" rx="3" fill="#0d6efd" /><text x="303" y="138" font-size="12" fill="#495057">378</text><text x="0" y="166" font-size="12" fill="#212529">WATER_WASTAGE</text><rect x="230" y="153" width="63" height="18" rx="3" fill="#0d6efd" /><text x="301" y="166" font-size="12" fill="#495057">365</text><text x="0" y="194" font-size="12" fill="#212529">DRAINAGE_SEWAGE_OVERFLOW</text><rect x="230" y="181" width="59" height="18" rx="3" fill="#0d6efd" /><text x="297" y="194" font-size="12" fill="#495057">341</text><text x="0" y="222" font-size="12" fill="#212529">TAP_FAUCET_LEAKAGE</text><rect x="230" y="209" width="58" height="18" rx="3" fill="#0d6efd" /><text x="296" y="222" font-size="12" fill="#495057">334</text><text x="0" y="250" font-size="12" fill="#212529">TANK_LEAKAGE_OVERFLOW</text><rect x="230" y="237" width="37" height="18" rx="3" fill="#0d6efd" /><text x="275" y="250" font-size="12" fill="#495057">216</text></svg>
+</div>
+
+<div class="grid">
+  <div class="card"><h2>Split Distribution</h2><table><thead><tr><th>Key</th><th>Count</th></tr></thead><tbody><tr><td><code>train</code></td><td>4635</td></tr><tr><td><code>validation</code></td><td>992</td></tr><tr><td><code>test</code></td><td>994</td></tr></tbody></table></div>
+  <div class="card"><h2>Quality Distribution</h2><table><thead><tr><th>Key</th><th>Count</th></tr></thead><tbody><tr><td><code>GOOD</code></td><td>6580</td></tr><tr><td><code>DARK</code></td><td>33</td></tr><tr><td><code>BLURRY</code></td><td>3</td></tr><tr><td><code>LOW_RESOLUTION</code></td><td>5</td></tr></tbody></table></div>
+  <div class="card"><h2>Severity Distribution</h2><table><thead><tr><th>Key</th><th>Count</th></tr></thead><tbody><tr><td><code>UNKNOWN</code></td><td>4239</td></tr><tr><td><code>NONE</code></td><td>2382</td></tr></tbody></table></div>
+  <div class="card"><h2>Resolution Distribution</h2><table><thead><tr><th>Key</th><th>Count</th></tr></thead><tbody><tr><td><code>512-1023px</code></td><td>4969</td></tr><tr><td><code>224-511px</code></td><td>1624</td></tr><tr><td><code>&lt;224px</code></td><td>28</td></tr></tbody></table></div>
+</div>
+
+<div class="card" style="margin-top:1.5rem;">
+  <h2>Warnings (Class Imbalance &amp; Leakage)</h2>
+  <ul><li>None</li></ul>
+</div>
+</body>
+</html>

@@ -1,0 +1,102 @@
+# AquaSentinel Dataset Engineering Configuration
+
+dataset:
+  raw_dir: "dataset/raw"
+  processed_dir: "dataset/processed"
+  rejected_dir: "dataset/rejected"
+  splits_dir: "dataset/splits"
+  annotations_dir: "annotations"
+  reports_dir: "reports"
+  labels_file: "annotations/labels.csv"
+  sources_file: "annotations/dataset_sources.csv"
+
+taxonomy:
+  primary_categories:
+    - PIPELINE_LEAKAGE
+    - TAP_FAUCET_LEAKAGE
+    - TANK_LEAKAGE_OVERFLOW
+    - WATERLOGGING_FLOODING
+    - DRAINAGE_SEWAGE_OVERFLOW
+    - WATER_WASTAGE
+    - INFRASTRUCTURE_DAMAGE
+    - NORMAL_WATER_SCENE
+    - UNRELATED
+  folder_to_category:
+    pipeline_leakage: PIPELINE_LEAKAGE
+    tap_faucet_leakage: TAP_FAUCET_LEAKAGE
+    tank_leakage_overflow: TANK_LEAKAGE_OVERFLOW
+    waterlogging_flooding: WATERLOGGING_FLOODING
+    drainage_sewage_overflow: DRAINAGE_SEWAGE_OVERFLOW
+    water_wastage: WATER_WASTAGE
+    infrastructure_damage: INFRASTRUCTURE_DAMAGE
+    normal_water_scene: NORMAL_WATER_SCENE
+    unrelated: UNRELATED
+  relevance_values:
+    - WATER_PROBLEM
+    - NORMAL_WATER
+    - UNRELATED
+  category_to_relevance:
+    PIPELINE_LEAKAGE: WATER_PROBLEM
+    TAP_FAUCET_LEAKAGE: WATER_PROBLEM
+    TANK_LEAKAGE_OVERFLOW: WATER_PROBLEM
+    WATERLOGGING_FLOODING: WATER_PROBLEM
+    DRAINAGE_SEWAGE_OVERFLOW: WATER_PROBLEM
+    WATER_WASTAGE: WATER_PROBLEM
+    INFRASTRUCTURE_DAMAGE: WATER_PROBLEM
+    NORMAL_WATER_SCENE: NORMAL_WATER
+    UNRELATED: UNRELATED
+  quality_values:
+    - GOOD
+    - BLURRY
+    - DARK
+    - OBSTRUCTED
+    - LOW_RESOLUTION
+  severity_values:
+    - NONE
+    - LOW
+    - MEDIUM
+    - HIGH
+    - UNKNOWN
+  review_states:
+    - CONFIRMED
+    - UNCERTAIN
+    - NEEDS_REVIEW
+
+validation:
+  supported_extensions: [".jpg", ".jpeg", ".png", ".webp"]
+  supported_pil_formats: ["JPEG", "PNG", "WEBP"]
+  min_width: 64
+  min_height: 64
+  max_file_size_bytes: 10485760  # 10 MB raw limit
+  # Quality flags (flagged for review, NOT auto-rejected)
+  dark_mean_brightness_threshold: 28.0
+  blur_laplacian_variance_threshold: 25.0
+  low_resolution_threshold: 160
+
+duplicates:
+  dhash_size: 8
+  # Normalized Hamming similarity in [0.0, 1.0]; >= 0.92 indicates near-duplicate
+  near_duplicate_similarity_threshold: 0.92
+  quarantine_exact_duplicates: true
+  quarantine_near_duplicates: false  # Flag near-duplicates in report by default to avoid losing distinct incidents
+
+splitting:
+  train_ratio: 0.70
+  validation_ratio: 0.15
+  test_ratio: 0.15
+  random_seed: 42
+  min_samples_per_class_warning: 50
+  copy_files_to_splits: true
+
+preprocessing:
+  target_width: 224
+  target_height: 224
+  color_mode: "RGB"
+  resize_strategy: "letterbox_pad"  # matches ML 2.0 ONNX spec
+  pad_color_rgb: [114, 114, 114]
+  apply_exif_orientation: true
+  normalization:
+    enabled: true
+    mean: [0.485, 0.456, 0.406]
+    std: [0.229, 0.224, 0.225]
+  output_format: "PNG"

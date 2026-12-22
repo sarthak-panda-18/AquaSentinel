@@ -1,0 +1,41 @@
+{
+  "dataset_version": "aquasentinel-ml2-v1",
+  "relevance_classes": [
+    "WATER_PROBLEM",
+    "NO_WATER_PROBLEM",
+    "UNRELATED"
+  ],
+  "problem_classes": [
+    "PIPELINE_LEAKAGE",
+    "TAP_FAUCET_LEAKAGE",
+    "TANK_LEAKAGE_OVERFLOW",
+    "WATERLOGGING_FLOODING",
+    "DRAINAGE_SEWAGE_OVERFLOW",
+    "WATER_WASTAGE",
+    "INFRASTRUCTURE_DAMAGE",
+    "NO_WATER_PROBLEM",
+    "UNRELATED",
+    "UNCERTAIN"
+  ],
+  "trainable_problem_classes": [
+    "PIPELINE_LEAKAGE",
+    "TAP_FAUCET_LEAKAGE",
+    "TANK_LEAKAGE_OVERFLOW",
+    "WATERLOGGING_FLOODING",
+    "DRAINAGE_SEWAGE_OVERFLOW",
+    "WATER_WASTAGE",
+    "INFRASTRUCTURE_DAMAGE"
+  ],
+  "split_ratios": {
+    "train": 0.70,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "group_split_column": "incident_id",
+  "min_samples_per_class_for_production": 100,
+  "min_eval_samples_per_class": 20,
+  "allowed_extensions": [".jpg", ".jpeg", ".png", ".webp"],
+  "min_image_width": 64,
+  "min_image_height": 64,
+  "max_file_size_bytes": 5242880
+}

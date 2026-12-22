@@ -11,6 +11,7 @@ import jakarta.annotation.PostConstruct;
 import jakarta.annotation.PreDestroy;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 
@@ -20,14 +21,25 @@ import java.awt.Graphics2D;
 import java.awt.RenderingHints;
 import java.awt.image.BufferedImage;
 import java.io.ByteArrayInputStream;
+import java.net.URI;
+import java.net.http.HttpClient;
+import java.net.http.HttpRequest;
+import java.net.http.HttpResponse;
+import java.nio.ByteBuffer;
 import java.nio.FloatBuffer;
+import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.time.Duration;
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Locale;
 import java.util.Map;
+import java.util.UUID;
 
 /**
- * In-process ONNX Runtime inference using the trained MobileNetV3 verifier and embedding models.
+ * Authoritative ML 2.0 analyzer: delegates over HTTP/1.1 to the Python FastAPI ml-service
+ * when configured and reachable, with in-process ONNX Runtime + Java quality gating as fallback.
  */
 @Service
 public class OnnxLeakMlService implements LeakMlAnalyzer {
@@ -40,6 +52,13 @@ public class OnnxLeakMlService implements LeakMlAnalyzer {
     private final String configPath;
     private final double uncertainLowThreshold;
     private final double positiveThresholdDefault;
+    private String mlServiceUrl = "";
+
+    private final ObjectMapper objectMapper = new ObjectMapper();
+    private final HttpClient httpClient = HttpClient.newBuilder()
+            .version(HttpClient.Version.HTTP_1_1)
+            .connectTimeout(Duration.ofSeconds(3))
+            .build();
 
     private OrtEnvironment env;
     private OrtSession verifierSession;
@@ -53,11 +72,11 @@ public class OnnxLeakMlService implements LeakMlAnalyzer {
     private String embeddingInputName = "input_image";
 
     public OnnxLeakMlService(
-            @Value("${app.ml.verifier-model-path:../dataset/aquasentinel_final.onnx}") String verifierModelPath,
-            @Value("${app.ml.embedding-model-path:../aquasentinel_mobilenetv3.onnx}") String embeddingModelPath,
-            @Value("${app.ml.config-path:../dataset/model_config.json}") String configPath,
-            @Value("${app.ml.uncertain-low-threshold:0.40}") double uncertainLowThreshold,
-            @Value("${app.ml.positive-threshold:0.60}") double positiveThresholdDefault) {
+            String verifierModelPath,
+            String embeddingModelPath,
+            String configPath,
+            double uncertainLowThreshold,
+            double positiveThresholdDefault) {
         this.verifierModelPath = verifierModelPath;
         this.embeddingModelPath = embeddingModelPath;
         this.configPath = configPath;
@@ -66,12 +85,24 @@ public class OnnxLeakMlService implements LeakMlAnalyzer {
         this.positiveThresholdDefault = positiveThresholdDefault;
     }
 
+    @Autowired
+    public OnnxLeakMlService(
+            @Value("${app.ml.verifier-model-path:../ML/dataset/aquasentinel_final.onnx}") String verifierModelPath,
+            @Value("${app.ml.embedding-model-path:../ML/docs/aquasentinel_mobilenetv3.onnx}") String embeddingModelPath,
+            @Value("${app.ml.config-path:../ML/dataset/model_config.json}") String configPath,
+            @Value("${app.ml.uncertain-low-threshold:0.40}") double uncertainLowThreshold,
+            @Value("${app.ml.positive-threshold:0.60}") double positiveThresholdDefault,
+            @Value("${app.ml.service-url:}") String mlServiceUrl) {
+        this(verifierModelPath, embeddingModelPath, configPath, uncertainLowThreshold, positiveThresholdDefault);
+        this.mlServiceUrl = mlServiceUrl != null ? mlServiceUrl.trim() : "";
+    }
+
     @PostConstruct
     public void init() {
         loadModelConfig();
         try {
             this.env = OrtEnvironment.getEnvironment();
-            Path verifier = resolveExistingPath(verifierModelPath, "dataset/aquasentinel_final.onnx");
+            Path verifier = resolveExistingPath(verifierModelPath, "ML/dataset/aquasentinel_final.onnx");
             if (verifier != null) {
                 this.verifierSession = env.createSession(verifier.toAbsolutePath().toString(), new OrtSession.SessionOptions());
                 log.info("Loaded leakage verification ONNX model from {}", verifier.toAbsolutePath());
@@ -79,7 +110,7 @@ public class OnnxLeakMlService implements LeakMlAnalyzer {
                 log.warn("Leakage verification ONNX model not found at {}", verifierModelPath);
             }
 
-            Path embedder = resolveExistingPath(embeddingModelPath, "aquasentinel_mobilenetv3.onnx");
+            Path embedder = resolveExistingPath(embeddingModelPath, "ML/docs/aquasentinel_mobilenetv3.onnx");
             if (embedder != null) {
                 this.embeddingSession = env.createSession(embedder.toAbsolutePath().toString(), new OrtSession.SessionOptions());
                 if (!embeddingSession.getInputNames().isEmpty()) {
@@ -105,57 +136,229 @@ public class OnnxLeakMlService implements LeakMlAnalyzer {
 
     @Override
     public MlAnalysisResult analyzeImage(byte[] imageBytes) {
-        if (imageBytes == null || imageBytes.length == 0 || verifierSession == null) {
+        if (imageBytes == null || imageBytes.length == 0) {
             return new MlAnalysisResult(
-                    "UNCERTAIN",
-                    0.0,
-                    true,
-                    modelVersion,
-                    false,
-                    getSeverityModelNote(),
-                    null
+                    "UNCERTAIN", 0.0, true, modelVersion, false, getSeverityModelNote(), null,
+                    "IMAGE_QUALITY_ISSUE", "UNCERTAIN", 0.0,
+                    "Uploaded image is empty.", "CORRUPTED", List.of()
+            );
+        }
+
+        if (!mlServiceUrl.isBlank()) {
+            MlAnalysisResult remote = tryRemoteAnalyze(imageBytes);
+            if (remote != null) {
+                return remote;
+            }
+        }
+
+        if (verifierSession == null) {
+            return new MlAnalysisResult(
+                    "UNCERTAIN", 0.0, true, modelVersion, false, getSeverityModelNote(), null
             );
         }
 
         BufferedImage resized = decodeAndResize(imageBytes);
         if (resized == null) {
             return new MlAnalysisResult(
-                    "UNCERTAIN",
-                    0.0,
-                    true,
-                    modelVersion,
-                    false,
-                    getSeverityModelNote(),
-                    null
+                    "UNCERTAIN", 0.0, true, modelVersion, false, getSeverityModelNote(), null,
+                    "IMAGE_QUALITY_ISSUE", "UNCERTAIN", 0.0,
+                    "Corrupted or unreadable image file.", "CORRUPTED", List.of()
+            );
+        }
+
+        QualityCheck quality = assessQuality(resized);
+        if (!"ACCEPTABLE".equals(quality.status())) {
+            return new MlAnalysisResult(
+                    "UNCERTAIN", 0.0, false, modelVersion, false, getSeverityModelNote(), null,
+                    "IMAGE_QUALITY_ISSUE", "UNCERTAIN", 0.0,
+                    quality.reason(), quality.status(), List.of()
             );
         }
 
         double positiveProb = runVerifier(resized);
         double roundedProb = Math.round(positiveProb * 10000.0) / 10000.0;
+        String verificationStatus;
         String status;
+        String problemType;
+        double confidence;
         boolean manualReview;
+        String reason;
+
         if (roundedProb >= positiveThreshold) {
-            status = "POSITIVE";
+            verificationStatus = "POSITIVE";
+            status = "DETECTED";
+            problemType = "PIPELINE_LEAKAGE";
+            confidence = roundedProb;
             manualReview = false;
+            reason = "Detected probable water leakage issue.";
         } else if (roundedProb >= uncertainLowThreshold) {
+            verificationStatus = "UNCERTAIN";
             status = "UNCERTAIN";
+            problemType = "UNCERTAIN";
+            confidence = roundedProb;
             manualReview = true;
+            reason = "Visual evidence is uncertain. Please upload a clearer photograph or route for coordinator review.";
         } else {
-            status = "NEGATIVE";
+            verificationStatus = "NEGATIVE";
+            status = "UNRELATED";
+            problemType = "UNRELATED";
+            confidence = Math.round((1.0 - roundedProb) * 10000.0) / 10000.0;
             manualReview = true;
+            reason = "The uploaded image does not appear to contain a reportable water problem.";
         }
+
+        List<MlAnalysisResult.PredictionItem> predictions = List.of(
+                new MlAnalysisResult.PredictionItem("WATER_PROBLEM", roundedProb),
+                new MlAnalysisResult.PredictionItem("NON_LEAK_OR_UNRELATED", Math.round((1.0 - roundedProb) * 10000.0) / 10000.0)
+        );
 
         String embedding = embeddingSession != null ? serializeEmbedding(runEmbedding(resized)) : null;
 
         return new MlAnalysisResult(
-                status,
+                verificationStatus,
                 roundedProb,
                 manualReview,
                 modelVersion,
                 false,
                 getSeverityModelNote(),
-                embedding
+                embedding,
+                status,
+                problemType,
+                confidence,
+                reason,
+                "ACCEPTABLE",
+                predictions
         );
+    }
+
+    private MlAnalysisResult tryRemoteAnalyze(byte[] imageBytes) {
+        try {
+            String boundary = UUID.randomUUID().toString().replace("-", "");
+            byte[] partHeader = ("--" + boundary + "\r\nContent-Disposition: form-data; name=\"file\"; filename=\"upload.jpg\"\r\nContent-Type: image/jpeg\r\n\r\n")
+                    .getBytes(StandardCharsets.UTF_8);
+            byte[] partFooter = ("\r\n--" + boundary + "--\r\n").getBytes(StandardCharsets.UTF_8);
+            ByteBuffer buf = ByteBuffer.allocate(partHeader.length + imageBytes.length + partFooter.length);
+            buf.put(partHeader).put(imageBytes).put(partFooter);
+
+            HttpRequest req = HttpRequest.newBuilder()
+                    .uri(URI.create(mlServiceUrl.replaceAll("/+$", "") + "/analyze"))
+                    .version(HttpClient.Version.HTTP_1_1)
+                    .timeout(Duration.ofSeconds(10))
+                    .header("Content-Type", "multipart/form-data; boundary=" + boundary)
+                    .POST(HttpRequest.BodyPublishers.ofByteArray(buf.array()))
+                    .build();
+
+            HttpResponse<String> resp = httpClient.send(req, HttpResponse.BodyHandlers.ofString());
+            if (resp.statusCode() != 200 && resp.statusCode() != 400 && resp.statusCode() != 413) {
+                log.warn("Remote ml-service returned HTTP {}: {}", resp.statusCode(), resp.body());
+                return null;
+            }
+            JsonNode root = objectMapper.readTree(resp.body());
+            String status = root.path("status").asText("UNCERTAIN");
+            String problemType = root.path("problemType").asText("UNCERTAIN");
+            double confidence = root.path("confidence").asDouble(0.0);
+            boolean manualReview = root.path("manualReviewRequired").asBoolean(true);
+            String reason = root.path("reason").asText("");
+            String qualityStatus = root.path("qualityStatus").asText("ACCEPTABLE");
+            String verStatus = root.path("verificationStatus").asText("UNCERTAIN");
+            double leakProb = root.path("leakProbability").asDouble(confidence);
+            String ver = root.path("modelVersion").asText(modelVersion);
+
+            List<MlAnalysisResult.PredictionItem> preds = new ArrayList<>();
+            if (root.has("predictions") && root.get("predictions").isArray()) {
+                for (JsonNode p : root.get("predictions")) {
+                    preds.add(new MlAnalysisResult.PredictionItem(
+                            p.path("label").asText(),
+                            p.path("probability").asDouble(0.0)
+                    ));
+                }
+            }
+
+            String embedding = null;
+            if ("ACCEPTABLE".equals(qualityStatus) && embeddingSession != null) {
+                BufferedImage resized = decodeAndResize(imageBytes);
+                if (resized != null) {
+                    embedding = serializeEmbedding(runEmbedding(resized));
+                }
+            }
+
+            return new MlAnalysisResult(
+                    verStatus,
+                    leakProb,
+                    manualReview,
+                    ver,
+                    false,
+                    getSeverityModelNote(),
+                    embedding,
+                    status,
+                    problemType,
+                    confidence,
+                    reason,
+                    qualityStatus,
+                    preds
+            );
+        } catch (Exception ex) {
+            log.warn("Remote ml-service unavailable ({}), falling back to in-process ONNX: {}", mlServiceUrl, ex.getMessage());
+            return null;
+        }
+    }
+
+    private record QualityCheck(String status, String reason) {
+    }
+
+    private QualityCheck assessQuality(BufferedImage img) {
+        double[][] gray = new double[TARGET_SIZE][TARGET_SIZE];
+        double sum = 0.0;
+        for (int y = 0; y < TARGET_SIZE; y++) {
+            for (int x = 0; x < TARGET_SIZE; x++) {
+                int rgb = img.getRGB(x, y);
+                double r = (rgb >> 16) & 0xFF;
+                double g = (rgb >> 8) & 0xFF;
+                double b = rgb & 0xFF;
+                double lum = 0.299 * r + 0.587 * g + 0.114 * b;
+                gray[y][x] = lum;
+                sum += lum;
+            }
+        }
+        int n = TARGET_SIZE * TARGET_SIZE;
+        double mean = sum / n;
+        double varSum = 0.0;
+        for (int y = 0; y < TARGET_SIZE; y++) {
+            for (int x = 0; x < TARGET_SIZE; x++) {
+                double d = gray[y][x] - mean;
+                varSum += d * d;
+            }
+        }
+        double std = Math.sqrt(varSum / n);
+        if (std < 8.0) {
+            return new QualityCheck("LOW_CONTRAST", "Image appears nearly blank or has insufficient visual detail.");
+        }
+        if (mean < 20.0) {
+            return new QualityCheck("TOO_DARK", "Image is too dark to verify a water issue. Please upload a well-lit photograph.");
+        }
+        if (mean > 246.0) {
+            return new QualityCheck("OVEREXPOSED", "Image is severely overexposed. Please upload a clearer photograph.");
+        }
+
+        double lapSum = 0.0;
+        double lapSqSum = 0.0;
+        for (int y = 0; y < TARGET_SIZE; y++) {
+            int ym = Math.max(0, y - 1);
+            int yp = Math.min(TARGET_SIZE - 1, y + 1);
+            for (int x = 0; x < TARGET_SIZE; x++) {
+                int xm = Math.max(0, x - 1);
+                int xp = Math.min(TARGET_SIZE - 1, x + 1);
+                double lap = gray[ym][x] + gray[yp][x] + gray[y][xm] + gray[y][xp] - 4.0 * gray[y][x];
+                lapSum += lap;
+                lapSqSum += lap * lap;
+            }
+        }
+        double lapMean = lapSum / n;
+        double lapVar = (lapSqSum / n) - (lapMean * lapMean);
+        if (lapVar < 22.0) {
+            return new QualityCheck("BLURRY", "Image is too blurry to verify details. Please upload a sharper photograph.");
+        }
+        return new QualityCheck("ACCEPTABLE", "Image quality is acceptable for analysis.");
     }
 
     @Override
@@ -267,7 +470,6 @@ public class OnnxLeakMlService implements LeakMlAnalyzer {
 
             int w = current.getWidth();
             int h = current.getHeight();
-            // Step down cleanly by halves for crisp anti-aliased downscaling to 224x224.
             while (w > TARGET_SIZE * 2 || h > TARGET_SIZE * 2) {
                 int nextW = Math.max(TARGET_SIZE, w / 2);
                 int nextH = Math.max(TARGET_SIZE, h / 2);
@@ -297,7 +499,7 @@ public class OnnxLeakMlService implements LeakMlAnalyzer {
     }
 
     private void loadModelConfig() {
-        Path cfg = resolveExistingPath(configPath, "dataset/model_config.json");
+        Path cfg = resolveExistingPath(configPath, "ML/dataset/model_config.json");
         if (cfg == null) return;
         try {
             JsonNode root = new ObjectMapper().readTree(Files.readString(cfg));
